@@ -1,0 +1,91 @@
+
+/* @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+ */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #141414;
+    font-family: Montserrat;
+    color: white;
+}
+/* ///////// HEADER START ///////// */
+.header__title {
+    font-size: 64px;
+    font-weight: 400;
+}
+
+.header {
+    padding: 16px 34px 0 34px;
+    display: flex;
+    column-gap: 74px;
+}
+
+/* ///////// HEADER END ///////// */
+
+.banner{
+    width: 100%;
+}
+
+.container{
+    width: 1320px;
+    margin: 0px auto;
+}
+
+.banner__text {
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 28px;
+}
+
+.character {
+    padding-top: 74px;
+    margin: 100px 0;
+}
+
+.character__luffy {
+    position: relative;
+}
+
+.hat{
+    position: absolute;
+    right: 0;
+    top: 30px;
+}
+
+.character__title {
+    font-size: 96px;
+    text-align: center;
+    font-weight: 400;
+}
+
+.row {
+    display: flex;
+}
+
+.col-6 {
+    width: 50%;
+    padding: 0 10px;
+}
+
+.character__img{
+    width: 100%;
+}
+
+.luffy__text {
+    margin-top: 110px;
+}
+
+.character__text {
+    margin-top: 52px;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.sanji__img {
+    margin-top: 190px;
+}
